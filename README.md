@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/mmohibali">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=680&lines=Backend%2C+Full-Stack+%26+Applied+AI+Engineer;Building+RL+Agents%2C+Desktop+Apps+%26+Scalable+APIs;Python+%7C+TypeScript+%7C+React+%7C+FastAPI+%7C+PyTorch+%7C+Tauri" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=800&lines=Backend%2C+Full-Stack+%26+Applied+AI+Engineer;Building+RL+Agents%2C+Desktop+Apps+%26+Scalable+APIs;Python+%7C+TypeScript+%7C+React+%7C+FastAPI+%7C+PyTorch+%7C+Tauri" alt="Typing SVG" />
 </a>
 
 <!-- SOCIAL & PROFILE BADGES -->
