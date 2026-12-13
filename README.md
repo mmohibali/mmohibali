@@ -230,7 +230,7 @@
 ---
 
 <div align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?authorColor=00F2FE&quoteColor=ffffff&theme=tokyonight" alt="Daily Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
 </div>
 
 <div align="center">
