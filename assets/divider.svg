@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="presentation">
+  <defs>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F2FE" stop-opacity="1" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sweep {
+        stroke-dasharray: 120 900;
+        animation: glide 3.6s linear infinite;
+      }
+      .core {
+        animation: corePulse 2.4s ease-in-out infinite;
+      }
+      @keyframes glide {
+        from { stroke-dashoffset: 1020; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes corePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <line x1="20" y1="14" x2="880" y2="14" stroke="#1E293B" stroke-width="1.2" />
+  <line x1="20" y1="14" x2="880" y2="14" stroke="url(#pulseGrad)" stroke-width="2.2" stroke-linecap="round" class="sweep" />
+  <polygon points="450,8 456,14 450,20 444,14" fill="#070B14" stroke="#00F2FE" stroke-width="1.5" class="core" />
+</svg>

@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="Relativistic Black Hole Singularity">
+  <defs>
+    
+    <radialGradient id="spaceAura" cx="46%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0.22" />
+      <stop offset="32%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="62%" stop-color="#4338CA" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="dopplerDisk" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0.05" />
+      <stop offset="18%" stop-color="#38BDF8" stop-opacity="0.88" />
+      <stop offset="34%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="48%" stop-color="#BAE6FD" stop-opacity="0.92" />
+      <stop offset="68%" stop-color="#6366F1" stop-opacity="0.62" />
+      <stop offset="86%" stop-color="#4C1D95" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="dopplerHot" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="25%" stop-color="#E0F2FE" stop-opacity="0.95" />
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="60%" stop-color="#00F2FE" stop-opacity="0.85" />
+      <stop offset="82%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.05" />
+    </linearGradient>
+
+    
+    <linearGradient id="dopplerOuter" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="22%" stop-color="#00F2FE" stop-opacity="0.55" />
+      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.5" />
+      <stop offset="78%" stop-color="#6D28D9" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="lensUpperGrad" cx="46%" cy="54%" r="54%">
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#7DD3FC" stop-opacity="0.72" />
+      <stop offset="70%" stop-color="#6366F1" stop-opacity="0.34" />
+      <stop offset="88%" stop-color="#312E81" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="lensLowerGrad" cx="47%" cy="46%" r="52%">
+      <stop offset="54%" stop-color="#E0F2FE" stop-opacity="0.85" />
+      <stop offset="64%" stop-color="#38BDF8" stop-opacity="0.48" />
+      <stop offset="80%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="horizonVoid" cx="56%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="86%" stop-color="#000000" />
+      <stop offset="96%" stop-color="#020612" />
+      <stop offset="100%" stop-color="#0A192F" />
+    </radialGradient>
+
+    
+    <linearGradient id="photonRingGrad" x1="0%" y1="45%" x2="100%" y2="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.22" />
+    </linearGradient>
+
+    
+    <linearGradient id="jetTopGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.45" />
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="jetBotGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38" />
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="anamorphicGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="bloomHeavy" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="11" />
+    </filter>
+    <filter id="bloomMid" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b1" />
+      <feGaussianBlur stdDeviation="1.2" in="SourceGraphic" result="b2" />
+      <feMerge>
+        <feMergeNode in="b1" />
+        <feMergeNode in="b2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="bloomCrisp" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.6" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="plasmaGrain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032 0.14" numOctaves="3" seed="11" result="noise" />
+      <feColorMatrix type="matrix" values="
+        0.2 0   0   0 0.05
+        0   0.6 0   0 0.15
+        0   0   1.0 0 0.25
+        0   0   0   0.38 0" in="noise" result="tinted" />
+      <feComposite in="tinted" in2="SourceGraphic" operator="in" />
+    </filter>
+
+    
+    <clipPath id="frontDiskClip">
+      <path d="M 22 210 A 188 40 0 0 0 398 210 L 274 210 A 64 11 0 0 1 146 210 Z" />
+    </clipPath>
+    <clipPath id="backDiskClip">
+      <path d="M 398 210 A 188 40 0 0 0 22 210 L 146 210 A 64 11 0 0 1 274 210 Z" />
+    </clipPath>
+
+    <style>
+      /* Keplerian differential velocities — every dasharray sums to 120 or 240 for zero-seam looping */
+      .k1    { stroke-dasharray: 52 28 16 24;        animation: flow240 1.7s linear infinite; }
+      .k2    { stroke-dasharray: 68 32 24 36 44 36;  animation: flow240 2.4s linear infinite; }
+      .k3    { stroke-dasharray: 84 46 32 78;        animation: flow240 3.5s linear infinite; }
+      .k4    { stroke-dasharray: 96 64 28 52;        animation: flow240 5.4s linear infinite; }
+      .k5    { stroke-dasharray: 110 70 20 40;       animation: flow240 8.2s linear infinite; }
+
+      /* Dark dust absorption ribbons */
+      .dust1 { stroke-dasharray: 72 48 36 84;        animation: flow240 4.2s linear infinite; }
+      .dust2 { stroke-dasharray: 90 50 40 60;        animation: flow240 6.8s linear infinite; }
+
+      /* Relativistic motion-blurred plasma knots */
+      .sp1   { stroke-dasharray: 10 230;             animation: flow240 1.9s linear infinite; }
+      .sp2   { stroke-dasharray: 7 113;              animation: flow240 2.9s linear infinite; animation-delay: -0.9s; }
+      .sp3   { stroke-dasharray: 14 226;             animation: flow240 4.7s linear infinite; animation-delay: -2.1s; }
+
+      /* Gravitational lens ripples &amp; polar jets */
+      .lensR { stroke-dasharray: 64 56 30 90;        animation: flow240 3.8s linear infinite; }
+      .jetUp { stroke-dasharray: 26 54;              animation: flow240 4.2s linear infinite; }
+
+      .photonPulse { animation: pBreath 4.2s ease-in-out infinite; }
+      .flarePulse  { animation: fBreath 3.6s ease-in-out infinite; }
+      .st1 { animation: twinkle 3.8s ease-in-out infinite; }
+      .st2 { animation: twinkle 5.1s ease-in-out infinite; animation-delay: -1.7s; }
+      .st3 { animation: twinkle 3.1s ease-in-out infinite; animation-delay: -0.9s; }
+
+      @keyframes flow240 {
+        from { stroke-dashoffset: 240; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes pBreath {
+        0%, 100% { opacity: 0.78; }
+        50%      { opacity: 1; }
+      }
+      @keyframes fBreath {
+        0%, 100% { opacity: 0.68; }
+        50%      { opacity: 0.96; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.18; }
+        50%      { opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  
+  <circle cx="210" cy="210" r="196" fill="url(#spaceAura)" />
+
+  
+  <g>
+    <circle cx="54" cy="74" r="0.8" fill="#E0F2FE" class="st1" />
+    <circle cx="88" cy="46" r="0.6" fill="#C7D2FE" class="st2" />
+    <circle cx="138" cy="36" r="1.0" fill="#FFFFFF" class="st3" />
+    <circle cx="268" cy="42" r="0.7" fill="#BAE6FD" class="st1" />
+    <circle cx="328" cy="64" r="1.1" fill="#FDE68A" class="st2" />
+    <circle cx="366" cy="112" r="0.7" fill="#E0F2FE" class="st3" />
+    <circle cx="380" cy="252" r="0.8" fill="#C7D2FE" class="st1" />
+    <circle cx="344" cy="322" r="1.0" fill="#FFFFFF" class="st2" />
+    <circle cx="290" cy="366" r="0.6" fill="#BAE6FD" class="st3" />
+    <circle cx="152" cy="378" r="0.9" fill="#E0F2FE" class="st1" />
+    <circle cx="84" cy="346" r="1.0" fill="#C7D2FE" class="st2" />
+    <circle cx="48" cy="296" r="0.7" fill="#FFFFFF" class="st3" />
+    <circle cx="38" cy="154" r="0.6" fill="#FDE68A" class="st2" />
+    <circle cx="116" cy="92" r="0.5" fill="#FFFFFF" class="st1" />
+    <circle cx="304" cy="300" r="0.6" fill="#7DD3FC" class="st3" />
+  </g>
+
+  
+  <g fill="none" stroke-linecap="round" opacity="0.45">
+    <path d="M 96 122 A 136 136 0 0 1 124 96" stroke="#BAE6FD" stroke-width="0.7" />
+    <path d="M 314 114 A 136 136 0 0 1 334 142" stroke="#C7D2FE" stroke-width="0.6" />
+    <path d="M 288 326 A 138 138 0 0 1 258 340" stroke="#7DD3FC" stroke-width="0.6" />
+    <path d="M 94 282 A 138 138 0 0 1 82 256" stroke="#E0F2FE" stroke-width="0.65" />
+  </g>
+
+  
+  <g transform="rotate(-16 210 210)">
+
+    
+    <g opacity="0.55">
+      <polygon points="207,156 213,156 226,22 194,22" fill="url(#jetTopGrad)" filter="url(#bloomHeavy)" />
+      <polygon points="207,264 213,264 224,396 196,396" fill="url(#jetBotGrad)" filter="url(#bloomHeavy)" />
+      <path d="M 210 156 L 210 30" fill="none" stroke="url(#jetTopGrad)" stroke-width="1.1" class="jetUp" />
+      <path d="M 210 264 L 210 388" fill="none" stroke="url(#jetBotGrad)" stroke-width="1.0" class="jetUp" />
+    </g>
+
+    
+    <g>
+      
+      <path d="M 396 210 A 186 38 0 0 0 24 210" fill="none" stroke="url(#dopplerDisk)" stroke-width="20" opacity="0.28" filter="url(#bloomHeavy)" />
+
+      
+      <path d="M 398 210 A 188 40 0 0 0 22 210 L 146 210 A 64 11 0 0 1 274 210 Z" fill="url(#dopplerDisk)" opacity="0.32" />
+
+      
+      <g clip-path="url(#backDiskClip)" fill="none" stroke-linecap="round">
+        <path d="M 390 210 A 180 37 0 0 0 30 210" stroke="url(#dopplerOuter)" stroke-width="1.1" class="k5" opacity="0.65" />
+        <path d="M 370 210 A 160 32 0 0 0 50 210" stroke="url(#dopplerDisk)" stroke-width="1.6" class="k4" opacity="0.72" />
+        <path d="M 346 210 A 136 26 0 0 0 74 210" stroke="url(#dopplerDisk)" stroke-width="1.9" class="k3" opacity="0.82" />
+        <path d="M 320 210 A 110 20 0 0 0 100 210" stroke="url(#dopplerHot)" stroke-width="1.6" class="k2" opacity="0.88" />
+        <path d="M 294 210 A 84 15 0 0 0 126 210" stroke="url(#dopplerHot)" stroke-width="1.4" class="k1" opacity="0.92" />
+        
+        <path d="M 358 210 A 148 29 0 0 0 62 210" stroke="#03060F" stroke-width="2.2" class="dust2" opacity="0.55" />
+      </g>
+    </g>
+
+    
+    <g>
+      
+      <path d="M 96 210 A 114 108 0 0 1 324 210 L 266 210 A 56 56 0 0 0 154 210 Z" fill="url(#lensUpperGrad)" opacity="0.48" filter="url(#bloomHeavy)" />
+      
+      <path d="M 106 210 A 104 98 0 0 1 314 210 L 266 210 A 56 56 0 0 0 154 210 Z" fill="url(#lensUpperGrad)" opacity="0.78" />
+      
+      <g fill="none" stroke-linecap="round">
+        <path d="M 304 210 A 94 88 0 0 0 116 210" stroke="url(#dopplerOuter)" stroke-width="1.2" opacity="0.55" class="k4" />
+        <path d="M 288 210 A 78 73 0 0 0 132 210" stroke="url(#dopplerDisk)" stroke-width="1.4" opacity="0.78" class="lensR" />
+        <path d="M 276 210 A 66 63 0 0 0 144 210" stroke="url(#dopplerHot)" stroke-width="1.3" opacity="0.92" filter="url(#bloomCrisp)" class="k2" />
+        <path d="M 270 210 A 60 59 0 0 0 150 210" stroke="#FFFFFF" stroke-width="0.9" opacity="0.88" class="k1" />
+      </g>
+
+      
+      <path d="M 122 210 A 88 84 0 0 0 298 210 L 266 210 A 56 56 0 0 1 154 210 Z" fill="url(#lensLowerGrad)" opacity="0.42" filter="url(#bloomMid)" />
+      <path d="M 134 210 A 76 74 0 0 0 286 210 L 266 210 A 56 56 0 0 1 154 210 Z" fill="url(#lensLowerGrad)" opacity="0.65" />
+      <g fill="none" stroke-linecap="round">
+        <path d="M 142 210 A 68 66 0 0 0 278 210" stroke="url(#dopplerDisk)" stroke-width="1.1" opacity="0.7" class="lensR" />
+        <path d="M 148 210 A 62 60 0 0 0 272 210" stroke="url(#dopplerHot)" stroke-width="1.0" opacity="0.88" filter="url(#bloomCrisp)" class="k2" />
+      </g>
+    </g>
+
+    
+    <g>
+      
+      <circle cx="210" cy="210" r="57.5" fill="none" stroke="url(#photonRingGrad)" stroke-width="3.2" filter="url(#bloomMid)" class="photonPulse" />
+      
+      <circle cx="210" cy="210" r="56" fill="url(#horizonVoid)" />
+      
+      <circle cx="210" cy="210" r="56.4" fill="none" stroke="url(#photonRingGrad)" stroke-width="1.15" filter="url(#bloomCrisp)" />
+      
+      <path d="M 186 159 A 56.6 56.6 0 0 0 186 261" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.92" filter="url(#bloomCrisp)" class="photonPulse" />
+    </g>
+
+    
+    <g>
+      
+      <path d="M 32 210 A 178 36 0 0 0 388 210" fill="none" stroke="url(#dopplerDisk)" stroke-width="22" opacity="0.34" filter="url(#bloomHeavy)" />
+      <path d="M 64 210 A 146 28 0 0 0 356 210" fill="none" stroke="url(#dopplerHot)" stroke-width="10" opacity="0.45" filter="url(#bloomMid)" />
+
+      
+      <path d="M 22 210 A 188 40 0 0 0 398 210 L 274 210 A 64 11 0 0 1 146 210 Z" fill="url(#dopplerDisk)" opacity="0.62" />
+      
+      <path d="M 22 210 A 188 40 0 0 0 398 210 L 274 210 A 64 11 0 0 1 146 210 Z" fill="#FFFFFF" filter="url(#plasmaGrain)" opacity="0.55" />
+
+      
+      <g clip-path="url(#frontDiskClip)" fill="none" stroke-linecap="round">
+        
+        <path d="M 26 210 A 184 39 0 0 0 394 210" stroke="url(#dopplerOuter)" stroke-width="1.0" class="k5" opacity="0.72" />
+        <path d="M 40 210 A 170 35 0 0 0 380 210" stroke="url(#dopplerOuter)" stroke-width="1.5" class="k4" opacity="0.78" />
+        
+        <path d="M 52 210 A 158 32 0 0 0 368 210" stroke="#030712" stroke-width="3.2" class="dust2" opacity="0.62" />
+
+        
+        <path d="M 62 210 A 148 30 0 0 0 358 210" stroke="url(#dopplerDisk)" stroke-width="2.1" class="k3" opacity="0.9" />
+        <path d="M 76 210 A 134 26 0 0 0 344 210" stroke="url(#dopplerHot)" stroke-width="1.7" class="k2" opacity="0.95" filter="url(#bloomCrisp)" />
+        
+        <path d="M 90 210 A 120 23 0 0 0 330 210" stroke="#040814" stroke-width="2.6" class="dust1" opacity="0.58" />
+
+        
+        <path d="M 102 210 A 108 20 0 0 0 318 210" stroke="url(#dopplerHot)" stroke-width="2.2" class="k2" filter="url(#bloomCrisp)" />
+        <path d="M 116 210 A 94 17 0 0 0 304 210" stroke="#FFFFFF" stroke-width="1.5" opacity="0.92" class="k1" filter="url(#bloomCrisp)" />
+        <path d="M 130 210 A 80 14 0 0 0 290 210" stroke="#E0F2FE" stroke-width="1.1" opacity="0.95" class="k1" />
+        <path d="M 140 210 A 70 12 0 0 0 280 210" stroke="#FFFFFF" stroke-width="0.8" opacity="0.88" class="k1" />
+
+        
+        <path d="M 68 210 A 142 28 0 0 0 352 210" stroke="#FFFFFF" stroke-width="1.6" class="sp3" filter="url(#bloomCrisp)" />
+        <path d="M 98 210 A 112 21 0 0 0 322 210" stroke="#7DD3FC" stroke-width="1.5" class="sp2" filter="url(#bloomCrisp)" />
+        <path d="M 124 210 A 86 15 0 0 0 296 210" stroke="#FFFFFF" stroke-width="1.4" class="sp1" filter="url(#bloomCrisp)" />
+      </g>
+
+      
+      <path d="M 138 211 A 72 13 0 0 0 282 211" fill="none" stroke="url(#dopplerHot)" stroke-width="1.2" opacity="0.9" filter="url(#bloomCrisp)" />
+    </g>
+
+    
+    <g class="flarePulse">
+      
+      <ellipse cx="136" cy="214" rx="34" ry="11" fill="#00F2FE" opacity="0.42" filter="url(#bloomHeavy)" />
+      <ellipse cx="142" cy="213" rx="18" ry="5" fill="#FFFFFF" opacity="0.72" filter="url(#bloomMid)" />
+      
+      <rect x="44" y="212.2" width="196" height="1.6" rx="0.8" fill="url(#anamorphicGrad)" filter="url(#bloomCrisp)" />
+      <rect x="76" y="211.5" width="132" height="3" rx="1.5" fill="url(#anamorphicGrad)" opacity="0.38" filter="url(#bloomMid)" />
+    </g>
+
+  </g>
+</svg>

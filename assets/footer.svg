@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 78" width="900" height="78" role="img" aria-label="End of Profile">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0D1528" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0" />
+      <stop offset="30%" stop-color="#00F2FE" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+      .beacon { animation: blink 2.2s ease-in-out infinite; }
+      .scan {
+        stroke-dasharray: 180 900;
+        animation: scanMove 4.5s linear infinite;
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes scanMove {
+        from { stroke-dashoffset: 1080; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="76" rx="14" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.2" />
+  <line x1="30" y1="62" x2="870" y2="62" stroke="#1E293B" stroke-width="1" />
+  <line x1="30" y1="62" x2="870" y2="62" stroke="url(#footLine)" stroke-width="2" class="scan" />
+
+  <circle cx="195" cy="34" r="3" fill="#00F2FE" class="beacon" />
+  <text x="450" y="38" text-anchor="middle" fill="#94A3B8" font-size="11.5" letter-spacing="1.6" class="mono">
+    // EOF  ·  PROOF BY BUILDING  ·  LET'S SHIP SOMETHING REAL
+  </text>
+  <circle cx="705" cy="34" r="3" fill="#818CF8" class="beacon" />
+</svg>
