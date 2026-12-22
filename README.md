@@ -1,48 +1,49 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,12,24,35&height=220&section=header&text=Mohib%20Ali&fontSize=70&fontColor=fff&animation=twinkling&desc=Backend%2C%20Full-Stack%20and%20AI%20Engineer&descSize=20&descAlignY=68&descAlign=50" width="100%" alt="Mohib Ali Header Banner" />
+<!-- CUSTOM ANIMATED HERO (6 ROTATING CAPABILITY LINES) -->
+<img src="./assets/hero.svg" width="100%" alt="Mohib Ali — Applied AI, Full-Stack & Distributed Systems" />
 
 <br/>
 
-<!-- ANIMATED TYPING SUBTITLE -->
-<a href="https://github.com/mmohibali">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=800&lines=Backend%2C+Full-Stack+%26+Applied+AI+Engineer;Building+RL+Agents%2C+Desktop+Apps+%26+Scalable+APIs;Python+%7C+TypeScript+%7C+React+%7C+FastAPI+%7C+PyTorch+%7C+Tauri" alt="Typing SVG" />
-</a>
-
 <!-- SOCIAL & PROFILE BADGES -->
 <p align="center">
-  <a href="https://github.com/mmohibali?tab=followers">
-    <img src="https://img.shields.io/github/followers/mmohibali?style=for-the-badge&logo=github&color=00F2FE&logoColor=white&labelColor=0d1117" alt="GitHub Followers" />
+  <a href="https://mohib-portfolio-alpha.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-070B14?style=for-the-badge&logo=vercel&logoColor=00F2FE" alt="Portfolio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=mmohibali&label=Profile%20Views&color=4FACFE&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/muhammad-mohib-ali-bb30b72a0">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-070B14?style=for-the-badge&logo=linkedin&logoColor=818CF8" alt="LinkedIn" />
   </a>
   <a href="mailto:mmohibali04@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-070B14?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
   </a>
-  <a href="https://mohib-portfolio-alpha.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-00C6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://github.com/mmohibali?tab=followers">
+    <img src="https://img.shields.io/github/followers/mmohibali?style=for-the-badge&logo=github&label=Followers&color=00F2FE&logoColor=white&labelColor=070B14" alt="Followers" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=mmohibali&label=Profile%20Views&color=818CF8&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 </div>
 
----
+<img align="right" width="330" src="./assets/singularity.svg" alt="Relativistic Black Hole Singularity" />
 
-> [!NOTE]
-> ### ⚡ About Me
-> **Computer Engineering graduate & Data Science Intern** focused on **Backend Engineering**, **Applied AI/ML**, and **Enterprise Integration**. I build production REST APIs, reinforcement learning & neuroevolution simulations, cross-platform desktop apps, and event-driven middleware with clean architecture and automated test suites.
+### ⚡ About Me
 
-| 🎯 Focus Area | Details |
-| :--- | :--- |
-| 🔭 **Currently Building** | **FocusFrame** — standalone desktop screen-recording & spring-camera zoom editor (Tauri + TypeScript) |
-| 🧠 **Applied AI & RL** | Neuroevolution (NEAT), Proximal Policy Optimization (PPO), PyTorch, and Hugging Face Transformers |
-| ⚙️ **Backend & Enterprise** | FastAPI, ASP.NET Core (C#), PostgreSQL, Docker, CI/CD, and IBM ACE / IBM MQ pub-sub messaging |
-| 🤝 **Open To** | Entry-level Software Engineering, Python Backend, Full-Stack, and Applied AI/ML roles |
+**Computer Engineering graduate & Data Science Intern** specializing in **Applied AI/ML**, **Full-Stack Engineering**, and **Enterprise Middleware**. I operate with a **proof-by-building** mindset—turning architecture specs and ML theory into production APIs, tested repositories, and interactive observability tools.
 
----
+- 🤖 **AI Agents & Security** — Multi-agent orchestration (**CrewAI**), **MCP v2** servers, SSE stream normalizers, and indirect prompt-injection firewalls.
+- 🧠 **RL & Deep Learning** — **AlphaZero / MCTS** (PyTorch + ONNX Web), **PPO** (Stable-Baselines3), **NEAT** neuroevolution, and fine-tuned **Transformers**.
+- ⚙️ **Backend & Enterprise** — **FastAPI**, **ASP.NET Core (.NET 8 / C#)**, **Java 17 (Spring-WS)**, **PostgreSQL**, Docker, and **IBM ACE / IBM MQ** pub-sub middleware.
+- 🖥️ **Native & Modern UI** — **React**, **Next.js**, **TypeScript**, **Tailwind CSS**, and **Tauri + Rust** desktop apps.
+
+Currently open to **Software Engineering**, **Full-Stack (.NET / React / Python)**, **Applied AI/LLM**, and **Research Internship** opportunities—feel free to explore the live builds below or reach out directly.
+
+<br clear="right"/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 🛠️ Tech Stack & Ecosystem
 
@@ -56,183 +57,175 @@
 
 **💻 Frontend, Desktop & DevOps**
 
-<img src="https://skillicons.dev/icons?i=ts,react,tailwind,vite,tauri,rust,docker,githubactions" alt="Frontend, Desktop and DevOps Stack" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,tauri,rust,docker,githubactions" alt="Frontend, Desktop and DevOps Stack" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/IBM%20ACE%20%26%20MQ-052FAD?style=for-the-badge&logoColor=white" alt="IBM ACE and MQ" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/Linux%20%26%20Bash-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux and Bash" />
+<img src="https://img.shields.io/badge/MCP%20v2-070B14?style=for-the-badge&logoColor=00F2FE" alt="MCP v2" />
+<img src="https://img.shields.io/badge/CrewAI-070B14?style=for-the-badge&logoColor=FF4B4B" alt="CrewAI" />
+<img src="https://img.shields.io/badge/ONNX%20Runtime-070B14?style=for-the-badge&logo=onnx&logoColor=00F2FE" alt="ONNX Runtime" />
+<img src="https://img.shields.io/badge/Hugging%20Face-070B14?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/IBM%20ACE%20%26%20MQ-070B14?style=for-the-badge&logoColor=818CF8" alt="IBM ACE and MQ" />
+<img src="https://img.shields.io/badge/Linux%20%26%20Bash-070B14?style=for-the-badge&logo=linux&logoColor=34D399" alt="Linux and Bash" />
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 🚀 Featured Projects
+
+#### 🧠 AI Agents, Reinforcement Learning & ML
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali?tab=repositories">🎥 FocusFrame</a>
-      </h3>
+      <h3 align="center"><a href="https://github.com/mmohibali/omni-mcp-gateway">🛡️ Omni MCP Gateway</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=black" alt="Tauri" />
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/TypeScript-0D1526?style=flat-square&logo=typescript&logoColor=00F2FE" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/MCP%20v2-0D1526?style=flat-square" alt="MCP v2" />
+        <img src="https://img.shields.io/badge/23%2F23%20Vitest-0D1526?style=flat-square&logo=vitest&logoColor=34D399" alt="Vitest" />
       </p>
-      <p><b>Standalone desktop screen-recording and dynamic zoom-editing app.</b></p>
+      <p><b>TypeScript MCP server, multi-provider SSE stream normalizer &amp; prompt-injection firewall.</b></p>
       <ul>
-        <li>Physics-driven <b>Hooke's Law spring camera</b> for smooth, cinematic zoom transitions.</li>
-        <li>Adjustable zoom regions, draggable video window overlays, and custom save directories.</li>
-        <li>Tested with <b>Vitest</b> and packaged as a lightweight native desktop app via <b>Tauri</b>.</li>
+        <li>Unifies live tool-call streams across <b>OpenAI</b>, <b>Anthropic</b>, and <b>Google Gemini</b>.</li>
+        <li>24-case indirect prompt-injection guard catching zero-width Unicode obfuscation &amp; exfiltration (<b>100% F1</b>).</li>
+        <li>Includes a live HTTP Protocol Inspector workbench backed by 23 passing Vitest tests.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali/adaptive-boss-neat">👾 Adaptive Boss Arena</a>
-      </h3>
+      <h3 align="center"><a href="https://github.com/mmohibali/alphazero-othello">⚫ AlphaZero-Lite Othello</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/AI-NEAT-00C6FF?style=flat-square" alt="NEAT" />
-        <img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
+        <img src="https://img.shields.io/badge/PyTorch-0D1526?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/ONNX%20Web-0D1526?style=flat-square&logo=onnx&logoColor=00F2FE" alt="ONNX Web" />
+        <img src="https://img.shields.io/badge/React%20%2B%20TS-0D1526?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       </p>
-      <p><b>2D top-down combat simulator with neuroevolving AI boss behavior.</b></p>
+      <p><b>AlphaZero RL &amp; Monte Carlo Tree Search engine running natively in the browser.</b></p>
       <ul>
-        <li>Evolves neural network topology and weights via <b>neat-python</b> across Easy/Normal/Hard tiers.</li>
-        <li>16 tactical <b>Time-to-Collision sensors</b> paired with a real-time 60 FPS neural topology HUD.</li>
-        <li>Backed by 14 automated <code>unittest</code> suites and GitHub Actions deployment.</li>
+        <li>64-bit <b>TypeScript bitboard</b> paired with a 319k-param <b>PyTorch</b> ResNet trained via self-play.</li>
+        <li>Exports generations to <b>ONNX Runtime Web</b> for zero-backend client-side neural inference.</li>
+        <li>Interactive analysis board displaying live MCTS policy &amp; value heatmaps.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali/autonomous-rl-track-racer">🏎️ Autonomous RL Track Racer</a>
-      </h3>
+      <h3 align="center"><a href="https://github.com/mmohibali/adaptive-boss-neat">👾 Adaptive Boss Arena</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/RL-PPO%20%2F%20Gymnasium-4FACFE?style=flat-square" alt="PPO Gymnasium" />
-        <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square" alt="Pygame" />
+        <img src="https://img.shields.io/badge/Python-0D1526?style=flat-square&logo=python&logoColor=00F2FE" alt="Python" />
+        <img src="https://img.shields.io/badge/NEAT-0D1526?style=flat-square" alt="NEAT" />
+        <img src="https://img.shields.io/badge/60%20FPS%20HTML5-0D1526?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
       </p>
-      <p><b>Self-learning 2D autonomous racer trained with Reinforcement Learning.</b></p>
+      <p><b>Neuroevolving 2D combat arena exported to a live browser game on GitHub Pages.</b></p>
       <ul>
-        <li>Trained using <b>Stable-Baselines3 (PPO)</b> and curriculum learning on procedurally generated tracks.</li>
-        <li>Custom 2D drift physics engine with <b>9-ray LIDAR</b> distance sensors.</li>
-        <li>Includes a side-by-side generation replay viewer to inspect agent progression.</li>
+        <li>Evolves network topology &amp; weights via <b>neat-python</b> across Easy, Normal, and Hard tiers.</li>
+        <li>16 tactical <b>Time-to-Collision sensors</b> paired with a live neural topology HUD.</li>
+        <li>Backed by 14 automated <code>unittest</code> suites and CI/CD GitHub Pages deployment.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali?tab=repositories">📂 DocuSort</a>
-      </h3>
+      <h3 align="center"><a href="https://github.com/mmohibali/autonomous-rl-track-racer">🏎️ Autonomous RL Track Racer</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/NLP-DistilBERT-FFD21E?style=flat-square" alt="DistilBERT" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/PyTorch-0D1526?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/PPO%20%2F%20Gymnasium-0D1526?style=flat-square" alt="PPO" />
+        <img src="https://img.shields.io/badge/pytest-0D1526?style=flat-square&logo=pytest&logoColor=34D399" alt="pytest" />
       </p>
-      <p><b>AI-assisted document organization and multi-cloud metadata indexing system.</b></p>
+      <p><b>Self-learning 2D autonomous racer trained with Proximal Policy Optimization.</b></p>
       <ul>
-        <li>15+ <b>FastAPI</b> endpoints with JWT/bcrypt authentication and <b>PostgreSQL (Neon DB)</b>.</li>
-        <li>Fine-tuned <b>DistilBERT</b> classifier for automated document categorization.</li>
-        <li>Containerized with <b>Docker</b> and automated CI/CD pipelines.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali/ace-mq-pubsub-router">🔀 IBM ACE & MQ Pub/Sub Router</a>
-      </h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/IBM%20ACE-052FAD?style=flat-square&logoColor=white" alt="IBM ACE" />
-        <img src="https://img.shields.io/badge/IBM%20MQ-0F62FE?style=flat-square&logoColor=white" alt="IBM MQ" />
-        <img src="https://img.shields.io/badge/ESQL%20%2F%20XSLT-6E40C9?style=flat-square" alt="ESQL and XSLT" />
-      </p>
-      <p><b>Enterprise middleware suite for event-driven financial payment routing.</b></p>
-      <ul>
-        <li>Implements topic-based pub/sub routing with fault-tolerant <b>Dead-Letter Queue (DLQ)</b> handling.</li>
-        <li>Includes an observability console and end-to-end integration tests.</li>
-        <li>Part of a broader middleware suite alongside SOAP/REST payment mediators.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/mmohibali?tab=repositories">📊 System Resource Monitor</a>
-      </h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      </p>
-      <p><b>Lightweight Linux telemetry and metric auditing engine.</b></p>
-      <ul>
-        <li>Direct <b>C-based</b> metric extraction from the Linux <code>/proc</code> filesystem.</li>
-        <li>Automated background <b>Bash</b> pipelines feeding real-time <b>Gnuplot</b> graphs.</li>
-        <li>Engineered for near-zero GUI overhead in resource-constrained environments.</li>
+        <li>Trained using <b>Stable-Baselines3 (PPO)</b> &amp; curriculum learning on procedural circuits.</li>
+        <li>Custom 2D drift physics engine equipped with <b>9-ray LIDAR</b> distance sensors.</li>
+        <li>Includes a generation replay viewer and automated <code>pytest</code> environment validation.</li>
       </ul>
     </td>
   </tr>
 </table>
 
----
+#### ⚙️ Full-Stack, Desktop & Enterprise Systems
 
-### 📊 GitHub Analytics & Activity
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/mmohibali/crew-provexa">🤖 PROVEXA</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/CrewAI-0D1526?style=flat-square" alt="CrewAI" />
+        <img src="https://img.shields.io/badge/FastAPI-0D1526?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React%20%2B%20Neon%20DB-0D1526?style=flat-square&logo=postgresql&logoColor=818CF8" alt="PostgreSQL" />
+      </p>
+      <p><b>Full-stack multi-agent AI platform for automated resume &amp; GitHub engineering audits.</b></p>
+      <ul>
+        <li>Orchestrates <b>3 asynchronous CrewAI crews (11 specialized agents)</b> over FastAPI &amp; PostgreSQL.</li>
+        <li>Built-in <b>Gemini &amp; Groq LLM failover</b> for resilient, low-latency inference pipelines.</li>
+        <li>Delivers candidate scoring, repo diagnostics, and structured engineering feedback in React.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/mmohibali/focusframe">🎥 FocusFrame</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Tauri-0D1526?style=flat-square&logo=tauri&logoColor=00F2FE" alt="Tauri" />
+        <img src="https://img.shields.io/badge/Rust%20%2B%20TS-0D1526?style=flat-square&logo=rust&logoColor=E2E8F0" alt="Rust" />
+        <img src="https://img.shields.io/badge/10%2F10%20Vitest-0D1526?style=flat-square&logo=vitest&logoColor=34D399" alt="Vitest" />
+      </p>
+      <p><b>Standalone native screen-recording and dynamic spring-camera zoom editor.</b></p>
+      <ul>
+        <li>Physics-driven <b>Hooke's Law spring camera</b> for smooth, cinematic zoom transitions.</li>
+        <li>Custom recording save directories, adjustable zoom keyframes, and draggable overlays.</li>
+        <li>Verified with <b>10 Vitest unit tests</b> and compiled as a lightweight desktop binary.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/mmohibali/ace-mq-pubsub-router">🏦 Enterprise Fintech Integration Suite</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/IBM%20ACE%20v11-0D1526?style=flat-square" alt="IBM ACE" />
+        <img src="https://img.shields.io/badge/IBM%20MQ-0D1526?style=flat-square" alt="IBM MQ" />
+        <img src="https://img.shields.io/badge/Java%2017%20%2F%20Spring--WS-0D1526?style=flat-square&logo=openjdk&logoColor=F59E0B" alt="Java 17" />
+      </p>
+      <p><b>3-repository enterprise middleware suite for event-driven payment routing.</b></p>
+      <ul>
+        <li>Topic-based pub/sub routing with <b>Dead-Letter Queue (DLQ)</b> handling &amp; SOAP/REST mediation.</li>
+        <li>Paired with <b>IBM Carbon</b> observability consoles and Python end-to-end test suites.</li>
+        <li>Repos: <a href="https://github.com/mmohibali/ace-mq-pubsub-router">Pub/Sub Router</a> · <a href="https://github.com/mmohibali/ace-fintech-payment-mediator">Payment Mediator</a> · <a href="https://github.com/mmohibali/core-banking-soap-service">Core Banking SOAP</a></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://drive.google.com/file/d/1Z-0UcLEZ8FtPiA7M-rX0yCi207W9hMjw/view?usp=sharing">📂 DocuSort ↗ Demo Video</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/FastAPI-0D1526?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/DistilBERT-0D1526?style=flat-square" alt="DistilBERT" />
+        <img src="https://img.shields.io/badge/Docker%20%2B%20CI%2FCD-0D1526?style=flat-square&logo=docker&logoColor=00F2FE" alt="Docker" />
+      </p>
+      <p><b>AI-assisted document organization &amp; multi-cloud metadata indexer (Capstone FYP).</b></p>
+      <ul>
+        <li>Led a 4-member team building <b>FastAPI</b> services, JWT/bcrypt auth, and <b>PostgreSQL</b> indexing.</li>
+        <li>Fine-tuned <b>DistilBERT</b> (Hugging Face Transformers) for automated document classification.</li>
+        <li>Private repository — <a href="https://drive.google.com/file/d/1Z-0UcLEZ8FtPiA7M-rX0yCi207W9hMjw/view?usp=sharing">watch the full system walkthrough on Drive</a>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mmohibali&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=mmohibali&show_icons=true&include_all_commits=true&hide_border=true&theme=default" />
-    <img height="175" src="https://github-stats-extended.vercel.app/api?username=mmohibali&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight" alt="Mohib Ali's GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mmohibali&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mmohibali&layout=compact&langs_count=8&hide_border=true&theme=default" />
-    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mmohibali&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" />
-  </picture>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 📊 Self-Hosted Telemetry & Commit Invaders
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mmohibali/mmohibali/output/telemetry-stats.svg" width="100%" alt="Live GitHub Telemetry & Streak Stats" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/mmohibali/mmohibali/output/commit-invaders.svg" width="100%" alt="Commit Invaders — Live Contribution Grid Arcade" />
 </div>
 
 <br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mmohibali&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=mmohibali&theme=default&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=mmohibali&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </picture>
-</div>
-
-<br/>
-
-<details open>
-  <summary><b>📈 Contribution Activity Graph & Snake Animation</b></summary>
-  <br/>
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmohibali&theme=tokyo-night&hide_border=true&area=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmohibali&theme=github-light&hide_border=true&area=true" />
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mmohibali&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-    </picture>
-  </div>
-  <br/>
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mmohibali/mmohibali/output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mmohibali/mmohibali/output/github-contribution-grid-snake.svg" />
-      <img src="https://raw.githubusercontent.com/mmohibali/mmohibali/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-    </picture>
-  </div>
-</details>
-
----
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,12,24,35&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer.svg" width="100%" alt="EOF Footer" />
 </div>
