@@ -129,13 +129,13 @@ Currently open to **Software Engineering**, **Full-Stack (.NET / React / Python)
       <p align="center">
         <img src="https://img.shields.io/badge/PyTorch-0D1526?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
         <img src="https://img.shields.io/badge/PPO%20%2F%20Gymnasium-0D1526?style=flat-square" alt="PPO" />
-        <img src="https://img.shields.io/badge/pytest-0D1526?style=flat-square&logo=pytest&logoColor=34D399" alt="pytest" />
+        <img src="https://img.shields.io/badge/FastAPI%20%2B%20R3F%203D-0D1526?style=flat-square&logo=threedotjs&logoColor=00F2FE" alt="FastAPI and React Three Fiber 3D" />
       </p>
-      <p><b>Self-learning 2D autonomous racer trained with Proximal Policy Optimization.</b></p>
+      <p><b>Autonomous PPO racing engine with a real-time 3D WebSocket telemetry viewer.</b></p>
       <ul>
-        <li>Trained using <b>Stable-Baselines3 (PPO)</b> &amp; curriculum learning on procedural circuits.</li>
-        <li>Custom 2D drift physics engine equipped with <b>9-ray LIDAR</b> distance sensors.</li>
-        <li>Includes a generation replay viewer and automated <code>pytest</code> environment validation.</li>
+        <li>Curriculum-trained <b>Stable-Baselines3 (PPO)</b> agent hitting <b>100% completion (9,161.65 mean reward)</b> across 50 unseen random circuits.</li>
+        <li>Custom 2D drift physics with Catmull-Rom tracks, skid marks, vectorized <b>9-ray LIDAR</b>, and a live neural activation visualizer.</li>
+        <li>Streams live runs via <b>FastAPI WebSockets</b> into a <b>React Three Fiber 3D</b> cockpit &amp; chase viewer, backed by <code>pytest</code> validation.</li>
       </ul>
     </td>
   </tr>
