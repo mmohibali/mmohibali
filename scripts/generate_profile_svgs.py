@@ -135,7 +135,7 @@ def compute_languages(repo_nodes):
             colors[lang] = edge["node"]["color"] or "#00F2FE"
 
     grand_total = sum(totals.values()) or 1
-    ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)[:5]
+    ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)[:6]
     return [
         {"name": name, "pct": (size / grand_total) * 100.0, "color": colors[name]}
         for name, size in ranked
