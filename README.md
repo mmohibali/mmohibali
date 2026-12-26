@@ -63,6 +63,8 @@ Currently open to **Software Engineering**, **Full-Stack (.NET / React / Python)
 
 <img src="https://img.shields.io/badge/MCP%20v2-070B14?style=for-the-badge&logoColor=00F2FE" alt="MCP v2" />
 <img src="https://img.shields.io/badge/CrewAI-070B14?style=for-the-badge&logoColor=FF4B4B" alt="CrewAI" />
+<img src="https://img.shields.io/badge/LangGraph-070B14?style=for-the-badge&logo=langchain&logoColor=34D399" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Streamlit-070B14?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
 <img src="https://img.shields.io/badge/ONNX%20Runtime-070B14?style=for-the-badge&logo=onnx&logoColor=00F2FE" alt="ONNX Runtime" />
 <img src="https://img.shields.io/badge/Hugging%20Face-070B14?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 <img src="https://img.shields.io/badge/IBM%20ACE%20%26%20MQ-070B14?style=for-the-badge&logoColor=818CF8" alt="IBM ACE and MQ" />
