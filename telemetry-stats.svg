@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" width="900" height="232" role="img" aria-label="Mohib Ali Live GitHub Telemetry">
+  <defs>
+    <linearGradient id="statBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#00F2FE" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="616" y="68" width="252" height="8" rx="4"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .ring-pulse { animation: ringGlow 3s ease-in-out infinite; }
+      @keyframes ringGlow { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="230" rx="14" fill="url(#statBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <text x="26" y="29" fill="#00F2FE" font-size="11" font-weight="700" letter-spacing="1.5" class="mono">GITHUB TELEMETRY // SELF-HOSTED GRAPHQL PIPELINE</text>
+  <text x="874" y="29" text-anchor="end" fill="#475569" font-size="10" class="mono">SYNCED 2026-12-26 04:21 UTC</text>
+  <line x1="20" y1="40" x2="880" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+  <g>
+    <text x="26" y="64" fill="#94A3B8" font-size="10.5" letter-spacing="1.2" class="mono">ENGINEERING OUTPUT (12 MO)</text>
+
+    <rect x="26" y="76" width="122" height="62" rx="8" fill="#0C1426" stroke="#1E293B"/>
+    <text x="38" y="96" fill="#64748B" font-size="10" class="mono">CONTRIBUTIONS</text>
+    <text x="38" y="124" fill="#FFFFFF" font-size="24" font-weight="800" class="sans">284</text>
+
+    <rect x="158" y="76" width="122" height="62" rx="8" fill="#0C1426" stroke="#1E293B"/>
+    <text x="170" y="96" fill="#64748B" font-size="10" class="mono">COMMITS</text>
+    <text x="170" y="124" fill="#00F2FE" font-size="24" font-weight="800" class="sans">266</text>
+
+    <rect x="26" y="148" width="80" height="62" rx="8" fill="#0C1426" stroke="#1E293B"/>
+    <text x="36" y="168" fill="#64748B" font-size="9.5" class="mono">REPOS</text>
+    <text x="36" y="195" fill="#E2E8F0" font-size="20" font-weight="700" class="sans">14</text>
+
+    <rect x="113" y="148" width="80" height="62" rx="8" fill="#0C1426" stroke="#1E293B"/>
+    <text x="123" y="168" fill="#64748B" font-size="9.5" class="mono">STARS</text>
+    <text x="123" y="195" fill="#FBBF24" font-size="20" font-weight="700" class="sans">7</text>
+
+    <rect x="200" y="148" width="80" height="62" rx="8" fill="#0C1426" stroke="#1E293B"/>
+    <text x="210" y="168" fill="#64748B" font-size="9.5" class="mono">PRs</text>
+    <text x="210" y="195" fill="#818CF8" font-size="20" font-weight="700" class="sans">1</text>
+  </g>
+
+  <line x1="302" y1="54" x2="302" y2="212" stroke="#1E293B" stroke-width="1"/>
+
+  <g>
+    <text x="448" y="64" text-anchor="middle" fill="#94A3B8" font-size="10.5" letter-spacing="1.2" class="mono">STREAK ENGINE</text>
+
+    <circle cx="448" cy="116" r="34" fill="none" stroke="#1E293B" stroke-width="6"/>
+    <circle cx="448" cy="116" r="34" fill="none" stroke="#00F2FE" stroke-width="6"
+            stroke-linecap="round" stroke-dasharray="213.63" stroke-dashoffset="28.48"
+            transform="rotate(-90 448 116)" class="ring-pulse"/>
+    <text x="448" y="120" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="800" class="sans">26</text>
+    <text x="448" y="135" text-anchor="middle" fill="#00F2FE" font-size="9" letter-spacing="1" class="mono">CURRENT</text>
+    <text x="448" y="165" text-anchor="middle" fill="#64748B" font-size="9.5" class="mono">Dec 01 – Dec 26</text>
+
+    <rect x="322" y="176" width="120" height="34" rx="7" fill="#0C1426" stroke="#1E293B"/>
+    <text x="382" y="191" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">LONGEST STREAK</text>
+    <text x="382" y="204" text-anchor="middle" fill="#818CF8" font-size="11.5" font-weight="700" class="mono">26 DAYS</text>
+
+    <rect x="454" y="176" width="120" height="34" rx="7" fill="#0C1426" stroke="#1E293B"/>
+    <text x="514" y="191" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">ACTIVE DAYS</text>
+    <text x="514" y="204" text-anchor="middle" fill="#34D399" font-size="11.5" font-weight="700" class="mono">44 / 365</text>
+  </g>
+
+  <line x1="594" y1="54" x2="594" y2="212" stroke="#1E293B" stroke-width="1"/>
+
+  <g>
+    <text x="616" y="61" fill="#94A3B8" font-size="10.5" letter-spacing="1.2" class="mono">TOP LANGUAGES</text>
+    <rect x="616" y="68" width="252" height="8" rx="4" fill="#1E293B"/>
+    <g clip-path="url(#langBarClip)"><rect x="616.0" y="68" width="99.5" height="8" fill="#3572A5"/><rect x="715.5" y="68" width="90.2" height="8" fill="#3178c6"/><rect x="805.6" y="68" width="18.6" height="8" fill="#e34c26"/><rect x="824.3" y="68" width="15.3" height="8" fill="#b07219"/><rect x="839.6" y="68" width="11.8" height="8" fill="#dea584"/><rect x="851.3" y="68" width="16.7" height="8" fill="#f1e05a"/></g>
+    <g><circle cx="620" cy="91" r="3.5" fill="#3572A5"/><text x="629" y="95" fill="#CBD5E1" font-size="10.5" class="mono">Python</text><text x="734" y="95" text-anchor="end" fill="#64748B" font-size="10" class="mono">39.5%</text><circle cx="748" cy="91" r="3.5" fill="#3178c6"/><text x="757" y="95" fill="#CBD5E1" font-size="10.5" class="mono">TypeScript</text><text x="862" y="95" text-anchor="end" fill="#64748B" font-size="10" class="mono">35.8%</text><circle cx="620" cy="111" r="3.5" fill="#e34c26"/><text x="629" y="115" fill="#CBD5E1" font-size="10.5" class="mono">HTML</text><text x="734" y="115" text-anchor="end" fill="#64748B" font-size="10" class="mono">7.4%</text><circle cx="748" cy="111" r="3.5" fill="#b07219"/><text x="757" y="115" fill="#CBD5E1" font-size="10.5" class="mono">Java</text><text x="862" y="115" text-anchor="end" fill="#64748B" font-size="10" class="mono">6.1%</text><circle cx="620" cy="131" r="3.5" fill="#dea584"/><text x="629" y="135" fill="#CBD5E1" font-size="10.5" class="mono">Rust</text><text x="734" y="135" text-anchor="end" fill="#64748B" font-size="10" class="mono">4.7%</text><circle cx="748" cy="131" r="3.5" fill="#f1e05a"/><text x="757" y="135" fill="#CBD5E1" font-size="10.5" class="mono">JavaScript</text><text x="862" y="135" text-anchor="end" fill="#64748B" font-size="10" class="mono">3.0%</text></g>
+
+    <text x="616" y="156" fill="#94A3B8" font-size="10" letter-spacing="1.1" class="mono">30-DAY MOMENTUM</text>
+    <text x="868" y="156" text-anchor="end" fill="#00F2FE" font-size="10" font-weight="700" class="mono">180 contribs</text>
+    <polygon points="616,206 616.0,206.0 624.7,206.0 633.4,206.0 642.1,206.0 650.8,204.7 659.4,186.3 668.1,200.8 676.8,199.4 685.5,192.9 694.2,185.0 702.9,204.7 711.6,189.0 720.3,168.0 729.0,199.4 737.7,202.1 746.3,202.1 755.0,204.7 763.7,203.4 772.4,200.8 781.1,198.1 789.8,202.1 798.5,196.8 807.2,202.1 815.9,186.3 824.6,203.4 833.2,195.5 841.9,196.8 850.6,198.1 859.3,194.2 868.0,203.4 868,206" fill="url(#sparkFill)"/>
+    <polyline points="616.0,206.0 624.7,206.0 633.4,206.0 642.1,206.0 650.8,204.7 659.4,186.3 668.1,200.8 676.8,199.4 685.5,192.9 694.2,185.0 702.9,204.7 711.6,189.0 720.3,168.0 729.0,199.4 737.7,202.1 746.3,202.1 755.0,204.7 763.7,203.4 772.4,200.8 781.1,198.1 789.8,202.1 798.5,196.8 807.2,202.1 815.9,186.3 824.6,203.4 833.2,195.5 841.9,196.8 850.6,198.1 859.3,194.2 868.0,203.4" fill="none" stroke="#00F2FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
